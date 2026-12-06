@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="430" viewBox="0 0 1240 430" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="1240" height="430" fill="#f7f4ec"/>
+  <text x="620" y="50" font-size="28" font-weight="700" fill="#1a1a1a" text-anchor="middle">从零搭建路线图：14 个阶段</text>
+  <text x="620" y="80" font-size="15" fill="#8a4b2a" text-anchor="middle">阶段 0–9 不碰现有网络 · 只有阶段 10 影响全家 · 11–12 可选</text>
+
+  <!-- row 1 -->
+  <g font-size="15" fill="#1a1a1a">
+    <rect x="30" y="120" width="158" height="86" rx="10" fill="#ffffff" stroke="#c9c2b4" stroke-width="2"/>
+    <text x="109" y="152" font-weight="700" text-anchor="middle">0 规划 IP</text><text x="109" y="178" font-size="13" fill="#666" text-anchor="middle">先填参数表</text>
+    <rect x="218" y="120" width="158" height="86" rx="10" fill="#ffffff" stroke="#c9c2b4" stroke-width="2"/>
+    <text x="297" y="152" font-weight="700" text-anchor="middle">1 备硬件</text><text x="297" y="178" font-size="13" fill="#666" text-anchor="middle">小主机/U盘/网线</text>
+    <rect x="406" y="120" width="158" height="86" rx="10" fill="#ffffff" stroke="#c9c2b4" stroke-width="2"/>
+    <text x="485" y="152" font-weight="700" text-anchor="middle">2 做启动盘</text><text x="485" y="178" font-size="13" fill="#666" text-anchor="middle">Ventoy 拷 ISO</text>
+    <rect x="594" y="120" width="158" height="86" rx="10" fill="#ffffff" stroke="#c9c2b4" stroke-width="2"/>
+    <text x="673" y="152" font-weight="700" text-anchor="middle">3 BIOS</text><text x="673" y="178" font-size="13" fill="#666" text-anchor="middle">虚拟化/来电自启</text>
+    <rect x="782" y="120" width="158" height="86" rx="10" fill="#eef3fa" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="861" y="152" font-weight="700" text-anchor="middle">4 装 PVE</text><text x="861" y="178" font-size="13" fill="#666" text-anchor="middle">向导五步</text>
+    <rect x="970" y="120" width="158" height="86" rx="10" fill="#eef3fa" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="1049" y="152" font-weight="700" text-anchor="middle">5 换源更新</text><text x="1049" y="178" font-size="13" fill="#666" text-anchor="middle">deb822 格式</text>
+  </g>
+  <g stroke="#8a4b2a" stroke-width="3">
+    <line x1="188" y1="163" x2="218" y2="163"/><line x1="376" y1="163" x2="406" y2="163"/><line x1="564" y1="163" x2="594" y2="163"/><line x1="752" y1="163" x2="782" y2="163"/><line x1="940" y1="163" x2="970" y2="163"/>
+    <line x1="1049" y1="206" x2="1049" y2="248"/>
+  </g>
+  <polygon points="1041,246 1057,246 1049,258" fill="#8a4b2a"/>
+
+  <!-- row 2 (reverse direction visual order left->right continues) -->
+  <g font-size="15" fill="#1a1a1a">
+    <rect x="30" y="262" width="158" height="86" rx="10" fill="#eef3fa" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="109" y="294" font-weight="700" text-anchor="middle">6 建旁路由 VM</text><text x="109" y="320" font-size="13" fill="#666" text-anchor="middle">导入 iStoreOS</text>
+    <rect x="218" y="262" width="158" height="86" rx="10" fill="#eef3fa" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="297" y="294" font-weight="700" text-anchor="middle">7 旁路由三件套</text><text x="297" y="320" font-size="13" fill="#666" text-anchor="middle">关DHCP/网关/伪装</text>
+    <rect x="406" y="262" width="158" height="86" rx="10" fill="#eef3fa" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="485" y="294" font-weight="700" text-anchor="middle">8 OpenClash</text><text x="485" y="320" font-size="13" fill="#666" text-anchor="middle">内核+订阅+规则</text>
+    <rect x="594" y="262" width="158" height="86" rx="10" fill="#fdf1e6" stroke="#d9b48c" stroke-width="2"/>
+    <text x="673" y="294" font-weight="700" text-anchor="middle">9 AdGuard</text><text x="673" y="320" font-size="13" fill="#666" text-anchor="middle">Docker 去广告</text>
+    <rect x="782" y="262" width="158" height="86" rx="10" fill="#b3392e" />
+    <text x="861" y="294" font-weight="700" fill="#ffffff" text-anchor="middle">10 全屋切换</text><text x="861" y="320" font-size="13" fill="#ffd9d4" text-anchor="middle">先试点 再改DHCP</text>
+    <rect x="970" y="262" width="158" height="86" rx="10" fill="#1a1a1a"/>
+    <text x="1049" y="294" font-weight="700" fill="#ffffff" text-anchor="middle">13 验收+备份</text><text x="1049" y="320" font-size="13" fill="#cfcfcf" text-anchor="middle">11/12 可选在前</text>
+  </g>
+  <g stroke="#8a4b2a" stroke-width="3">
+    <line x1="188" y1="305" x2="218" y2="305"/><line x1="376" y1="305" x2="406" y2="305"/><line x1="564" y1="305" x2="594" y2="305"/><line x1="752" y1="305" x2="782" y2="305"/><line x1="940" y1="305" x2="970" y2="305"/>
+  </g>
+  <text x="620" y="398" font-size="14" fill="#666" text-anchor="middle">首次总耗时约半天 · 熟手 2–3 小时 · 阶段 11 Windows 直通、12 Tailscale exit node 为可选支线</text>
+</svg>

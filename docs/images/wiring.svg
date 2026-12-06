@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="520" viewBox="0 0 1240 520" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="1240" height="520" fill="#f7f4ec"/>
+  <text x="620" y="50" font-size="28" font-weight="700" fill="#1a1a1a" text-anchor="middle">接线：装机时接「调试形态」，上岗后不用改线</text>
+
+  <!-- left: debug -->
+  <rect x="40" y="84" width="560" height="330" rx="14" fill="#ffffff" stroke="#c9c2b4" stroke-width="2"/>
+  <text x="320" y="124" font-size="20" font-weight="700" fill="#1f3a5f" text-anchor="middle">装机阶段（阶段 2–9）</text>
+  <g font-size="16" fill="#1a1a1a">
+    <rect x="200" y="150" width="240" height="70" rx="10" fill="#eef3fa" stroke="#9db4d0" stroke-width="1.5"/>
+    <text x="320" y="180" font-weight="700" text-anchor="middle">N100 小主机</text>
+    <text x="320" y="204" font-size="13" fill="#666" text-anchor="middle">这时只是局域网一台普通设备</text>
+    <text x="90" y="168">显示器</text><text x="90" y="192" font-size="13" fill="#666">HDMI</text>
+    <text x="90" y="238">键盘</text><text x="90" y="262" font-size="13" fill="#666">USB</text>
+    <text x="90" y="308">U 盘</text><text x="90" y="332" font-size="13" fill="#666">USB · 装完拔掉</text>
+    <text x="90" y="378">主路由 LAN 口</text><text x="90" y="402" font-size="13" fill="#666">网线 → 网口1 (nic0)</text>
+  </g>
+  <g stroke="#8a4b2a" stroke-width="2.5">
+    <line x1="150" y1="180" x2="200" y2="180"/><line x1="130" y1="250" x2="200" y2="250"/><line x1="130" y1="320" x2="200" y2="320"/><line x1="190" y1="390" x2="260" y2="220"/>
+  </g>
+  <text x="320" y="446" font-size="14" fill="#666" text-anchor="middle">光猫、主路由、家人设备：一个都不动，装坏了也不影响任何人</text>
+
+  <!-- right: production -->
+  <rect x="640" y="84" width="560" height="330" rx="14" fill="#ffffff" stroke="#1f3a5f" stroke-width="2.5"/>
+  <text x="920" y="124" font-size="20" font-weight="700" fill="#1f3a5f" text-anchor="middle">上岗后（阶段 10 之后）</text>
+  <g font-size="16" fill="#1a1a1a">
+    <rect x="800" y="150" width="240" height="70" rx="10" fill="#eef3fa" stroke="#9db4d0" stroke-width="1.5"/>
+    <text x="920" y="180" font-weight="700" text-anchor="middle">N100 小主机</text>
+    <text x="920" y="204" font-size="13" fill="#666" text-anchor="middle">显示器/键盘/U盘 全部拔掉</text>
+    <text x="690" y="290">主路由 LAN 口</text><text x="690" y="314" font-size="13" fill="#666">还是那一根网线</text>
+    <text x="690" y="360">管理方式</text><text x="690" y="384" font-size="13" fill="#666">浏览器开后台 / Tailscale 远程</text>
+  </g>
+  <g stroke="#8a4b2a" stroke-width="2.5">
+    <line x1="790" y1="300" x2="860" y2="220"/>
+  </g>
+  <text x="920" y="446" font-size="14" fill="#8a4b2a" text-anchor="middle">旁路由不靠串线位置，靠 DHCP 下发的网关地址生效</text>
+
+  <rect x="290" y="472" width="660" height="36" rx="18" fill="#1a1a1a"/>
+  <text x="620" y="496" font-size="15" fill="#ffffff" text-anchor="middle">红线：任何设备都不要接光猫 LAN 口上网（网关会变成 .1.1，绕过旁路由）</text>
+</svg>

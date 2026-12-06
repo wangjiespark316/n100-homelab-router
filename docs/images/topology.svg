@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="1240" height="760" fill="#f7f4ec"/>
+  <text x="620" y="52" font-size="30" font-weight="700" fill="#1a1a1a" text-anchor="middle">家庭网络拓扑：光猫 → 主路由 → N100（PVE）</text>
+  <text x="620" y="84" font-size="16" fill="#8a4b2a" text-anchor="middle">旁路由靠 DHCP 下发网关 .2 生效，不串在主干上 · 改 DHCP 即可回退</text>
+
+  <!-- internet -->
+  <rect x="470" y="110" width="300" height="64" rx="12" fill="#ffffff" stroke="#c9c2b4" stroke-width="2"/>
+  <text x="620" y="138" font-size="19" font-weight="600" fill="#1a1a1a" text-anchor="middle">联通千兆入户</text>
+  <text x="620" y="162" font-size="14" fill="#666" text-anchor="middle">光猫拨号 · 192.168.1.1 · MTU 1480</text>
+  <line x1="620" y1="174" x2="620" y2="206" stroke="#8a4b2a" stroke-width="3"/>
+  <polygon points="612,204 628,204 620,218" fill="#8a4b2a"/>
+
+  <!-- main router -->
+  <rect x="400" y="220" width="440" height="96" rx="12" fill="#1f3a5f"/>
+  <text x="620" y="254" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">主路由器 TP-Link XDR3020 · 192.168.0.1</text>
+  <text x="620" y="282" font-size="15" fill="#cfd9e8" text-anchor="middle">WiFi：xiaojie / xiaojie_5G</text>
+  <text x="620" y="304" font-size="15" fill="#ffd9a8" text-anchor="middle">DHCP 下发：网关 = .2 ｜ DNS = .10 / .2 ← 全屋总开关</text>
+  <line x1="620" y1="316" x2="620" y2="348" stroke="#8a4b2a" stroke-width="3"/>
+  <polygon points="612,346 628,346 620,360" fill="#8a4b2a"/>
+
+  <!-- N100 box -->
+  <rect x="180" y="362" width="880" height="300" rx="14" fill="#ffffff" stroke="#1f3a5f" stroke-width="2.5"/>
+  <text x="620" y="398" font-size="22" font-weight="700" fill="#1f3a5f" text-anchor="middle">N100 小主机 ACEMAGIC S1 · Proxmox VE 9.2.2 · 管理 192.168.0.10</text>
+  <text x="620" y="424" font-size="14" fill="#666" text-anchor="middle">Tailscale 100.94.52.49 · 来电自启 · 双网口千兆</text>
+
+  <rect x="210" y="446" width="250" height="120" rx="10" fill="#eef3fa" stroke="#9db4d0" stroke-width="1.5"/>
+  <text x="335" y="482" font-size="18" font-weight="700" fill="#1f3a5f" text-anchor="middle">VM 101 旁路由</text>
+  <text x="335" y="508" font-size="14" fill="#333" text-anchor="middle">iStoreOS · 192.168.0.2</text>
+  <text x="335" y="532" font-size="14" fill="#333" text-anchor="middle">OpenClash（mihomo）</text>
+  <text x="335" y="554" font-size="13" fill="#8a4b2a" text-anchor="middle">国内直连 · 国外走代理</text>
+
+  <rect x="495" y="446" width="250" height="120" rx="10" fill="#eef3fa" stroke="#9db4d0" stroke-width="1.5"/>
+  <text x="620" y="482" font-size="18" font-weight="700" fill="#1f3a5f" text-anchor="middle">VM 100 Windows 11</text>
+  <text x="620" y="508" font-size="14" fill="#333" text-anchor="middle">192.168.0.120</text>
+  <text x="620" y="532" font-size="14" fill="#333" text-anchor="middle">核显直通 · HDMI 出画面</text>
+  <text x="620" y="554" font-size="13" fill="#666" text-anchor="middle">可选，不是软路由必需</text>
+
+  <rect x="780" y="446" width="250" height="120" rx="10" fill="#fdf1e6" stroke="#d9b48c" stroke-width="1.5"/>
+  <text x="905" y="482" font-size="18" font-weight="700" fill="#8a4b2a" text-anchor="middle">Docker（宿主机）</text>
+  <text x="905" y="508" font-size="14" fill="#333" text-anchor="middle">AdGuard Home · Kuma</text>
+  <text x="905" y="532" font-size="14" fill="#333" text-anchor="middle">Vaultwarden · HA · frpc</text>
+  <text x="905" y="554" font-size="13" fill="#666" text-anchor="middle">s1panel 小屏 :8686</text>
+
+  <text x="620" y="606" font-size="15" fill="#333" text-anchor="middle">DNS 链路：设备 → AdGuard（.10:53 去广告）→ OpenClash（.2:7874 分流）→ 直连 / 机场节点</text>
+  <text x="620" y="634" font-size="14" fill="#666" text-anchor="middle">VM 102 HAOS 已停（仅回滚备份）· 实际在用的是 Docker 版 Home Assistant</text>
+
+  <!-- clients -->
+  <rect x="330" y="686" width="580" height="52" rx="26" fill="#1a1a1a"/>
+  <text x="620" y="719" font-size="17" fill="#ffffff" text-anchor="middle">手机 / Mac / 平板 / 电视 —— 连上 WiFi 即自动翻墙 + 去广告</text>
+</svg>

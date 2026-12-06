@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="360" viewBox="0 0 1240 360" font-family="-apple-system,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <rect width="1240" height="360" fill="#f7f4ec"/>
+  <text x="620" y="50" font-size="28" font-weight="700" fill="#1a1a1a" text-anchor="middle">一次访问是怎么走的：DNS 去广告 + 流量分流</text>
+
+  <g font-size="16" fill="#1a1a1a">
+    <rect x="30" y="110" width="200" height="110" rx="12" fill="#ffffff" stroke="#c9c2b4" stroke-width="2"/>
+    <text x="130" y="152" font-weight="700" text-anchor="middle">家里设备</text>
+    <text x="130" y="180" font-size="13" fill="#666" text-anchor="middle">网关 .2 · DNS .10</text>
+    <text x="130" y="202" font-size="13" fill="#666" text-anchor="middle">（DHCP 自动下发）</text>
+
+    <rect x="290" y="110" width="230" height="110" rx="12" fill="#fdf1e6" stroke="#d9b48c" stroke-width="2"/>
+    <text x="405" y="152" font-weight="700" text-anchor="middle">AdGuard Home .10:53</text>
+    <text x="405" y="180" font-size="13" fill="#666" text-anchor="middle">广告域名 → 0.0.0.0 拦掉</text>
+    <text x="405" y="202" font-size="13" fill="#666" text-anchor="middle">正常域名 → 放行给上游</text>
+
+    <rect x="580" y="110" width="230" height="110" rx="12" fill="#eef3fa" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="695" y="152" font-weight="700" text-anchor="middle">OpenClash .2:7874</text>
+    <text x="695" y="180" font-size="13" fill="#666" text-anchor="middle">按规则判断国内 / 国外</text>
+    <text x="695" y="202" font-size="13" fill="#666" text-anchor="middle">国外返回 fake-ip</text>
+
+    <rect x="870" y="84" width="340" height="62" rx="12" fill="#1a1a1a"/>
+    <text x="1040" y="122" fill="#ffffff" font-weight="700" text-anchor="middle">国内站点 → 直连宽带出去（快、不耗流量）</text>
+    <rect x="870" y="176" width="340" height="62" rx="12" fill="#1f3a5f"/>
+    <text x="1040" y="214" fill="#ffffff" font-weight="700" text-anchor="middle">国外站点 → 机场节点出去（自动选最快）</text>
+  </g>
+  <g stroke="#8a4b2a" stroke-width="3">
+    <line x1="230" y1="165" x2="290" y2="165"/>
+    <line x1="520" y1="165" x2="580" y2="165"/>
+    <line x1="810" y1="150" x2="870" y2="120"/>
+    <line x1="810" y1="185" x2="870" y2="205"/>
+  </g>
+  <g fill="#8a4b2a">
+    <polygon points="286,157 300,165 286,173"/>
+    <polygon points="576,157 590,165 576,173"/>
+    <polygon points="862,110 878,116 864,128"/>
+    <polygon points="864,196 878,202 862,212"/>
+  </g>
+  <text x="620" y="286" font-size="15" fill="#333" text-anchor="middle">兜底：AdGuard 挂了，设备自动切备用 DNS .2 —— 只失去去广告，上网和翻墙不受影响</text>
+  <text x="620" y="318" font-size="14" fill="#666" text-anchor="middle">验收三件套：广告域名返回 0.0.0.0 ｜ 国外域名 fake-ip 且能打开 ｜ 国内域名真实 IP 且秒开</text>
+</svg>
