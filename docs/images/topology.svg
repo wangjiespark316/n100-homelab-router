@@ -21,7 +21,7 @@
   <!-- N100 box -->
   <rect x="180" y="362" width="880" height="300" rx="14" fill="#ffffff" stroke="#1f3a5f" stroke-width="2.5"/>
   <text x="620" y="398" font-size="22" font-weight="700" fill="#1f3a5f" text-anchor="middle">N100 小主机 ACEMAGIC S1 · Proxmox VE 9.2.2 · 管理 192.168.0.10</text>
-  <text x="620" y="424" font-size="14" fill="#666" text-anchor="middle">Tailscale 100.94.52.49 · 来电自启 · 双网口千兆</text>
+  <text x="620" y="424" font-size="14" fill="#666" text-anchor="middle">Tailscale 远程可达 · 来电自启 · 双网口千兆</text>
 
   <rect x="210" y="446" width="250" height="120" rx="10" fill="#eef3fa" stroke="#9db4d0" stroke-width="1.5"/>
   <text x="335" y="482" font-size="18" font-weight="700" fill="#1f3a5f" text-anchor="middle">VM 101 旁路由</text>
